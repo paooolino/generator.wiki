@@ -17,3 +17,5 @@ Follow these steps to create a complete web application.
 7. Define the actions in the View-Model files.
 
 8. Implement the Utils functions and helpers needed to execute the actions.
+
+9. Write tests for both View and Action routes.
