@@ -8,7 +8,7 @@ Follow these steps to create a complete web application.
 
 3. Use the router object to set the links between the pages in the template files.
 
-4. Use getTemplateUrl to link correctly static assets (images, js, css) in the template files.
+4. Use relative paths starting with "/" to link correctly static assets (images, js, css) in the template files.
 
 5. Define the Html components needed in the Html service file.
 
